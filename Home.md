@@ -15,3 +15,50 @@ There is no limit to the number of dashboards you can have. Dashboard can host m
 Each widget can be connected to a collection/table in a different data source, giving you the ability to draw analytics from different datasources on any given dashboard. A widget can be placed anywhere on a dashboard and is completely responsive. There are 24 different combination of width and height allowed for a widget. So, every dashboard can be unique in style. Widgets are cloneable, and you can have as many copies of the same widget as you want on different dashboards.
 
 The datasources should be set in config.json under /routes. You may have as many instances of Mongodb or Ms Sql server as you want. ‘Alias’ property should be unique to properly identify the datasource.
+
+
+
+Segmentation:
+Drata provides an elegant way to slice/dice and group your data. The way aggregations are done very closely resembles the way you would use aggregations on a sql query. There are 3 components of segmentation. 
+Selections
+Conditions
+Aggregations
+Setting up sliding or static date range
+I am going to use a dataset for fictitious Shopping website checkout data.
+
+
+
+
+<table>
+<tr>
+	<th>ItemType</th>
+	<th>Price</th>
+	<th>Geography</th>
+	<th>Sex</th>
+	<th>Discount</th>
+	<th>AgeGroup</th>
+	<th>CheckoutDate</th>
+</tr>
+<tr>
+	<td>jeans</td>
+	<td>100</td>
+	<td>texas</td>
+	<td>male</td>
+	<td>20</td>
+	<td>30</td>
+	<td>1/9/2014</td>
+</tr>
+<tr>
+	<td>skirt</td>
+	<td>80</td>
+	<td>arizona</td>
+	<td>female</td>
+	<td>10</td>
+	<td>20</td>
+	<td>1/10/2014</td>
+</tr>
+</table>
+
+
+Selections:
+Just like sql query, selections comprises of the properties of your collection/table.

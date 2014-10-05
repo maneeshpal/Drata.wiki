@@ -61,4 +61,26 @@ I am going to use a dataset for fictitious Shopping website checkout data.
 
 
 Selections:
-Just like sql query, selections comprises of the properties of your collection/table.
+Every selection box has 3 components.
+autocomplete textbox dropdown combo.
+	All the available properties are mapped to a dropdown textbox combo that helps you find the property you want to select.
+Dropdown prefix to signify the aggregation.
+	This dropdown has <i>value, count, sum, min and max</i>. By default ‘“value” is selected which means that there is no aggregation. The other options pretty much self implies their purpose.
+A “+” that converts simple selection to complex selection.
+	You can apply arithmetic operation between 2 or more properties to produce a derived selection. These type of selections are referred to as “Complex selections”. 
+
+Complex selections:
+You may have as many nested levels of complex selections as you wish. Ex: a + (b + (c * d)) + e. Every complex selection should have “Alias name” specified.
+
+Percentage change:
+For Line, area, numeric and scatter plots, you have the ability to specify the percentage change for the selections you make. For example, when you may select percentage change in the average of “price” over time. 
+
+
+
+
+
+
+
+
+
+![](http://i.imgur.com/UBWmPb8.png)

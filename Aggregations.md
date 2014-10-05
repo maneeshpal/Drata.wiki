@@ -12,3 +12,11 @@ track charts have 3 components
 <li>split by</li>
 <li>interval for timeseries</li>
 </ol>
+
+##### the x-axis
+The x-axis can be any numeric or date property. You cannot have string/varchar property because it doesn't make sense :-)
+For added convenience, you can see that x-axis property type dropdown supports "currency", which just means that the chart will show x-axis formatted as currency, for all other purposes it is treated as number.
+When a property type is selected, the textbox dropdown combo filters the properties based on their type. You may specify a property that is not in the dropdown, because it is possible that drata doesn't show all the properties of your collection. This happens with schema-less/document based datasources like MongoDb, it is impossible to keep track of all the properties of all the items in a collection. However in Ms Sql server, drata will be able to find all the properties of the table being visualized.
+
+#####split by
+

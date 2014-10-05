@@ -1,5 +1,3 @@
-overview
-
 ### Drata is a simple data visualization tool built with primary focus on data segmentation.
 
 how it works ?

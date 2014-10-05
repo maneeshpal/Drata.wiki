@@ -83,4 +83,4 @@ For Line, area, numeric and scatter plots, you have the ability to specify the p
 
 
 
-![](http://i.imgur.com/UBWmPb8.png)
+![](http://i.imgur.com/UBWmPb8.png?1)

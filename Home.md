@@ -8,6 +8,8 @@ Drata is a single page app, that runs on Node, and the visualizations are powere
 
 ###Resources
 
+* <a href="/maneeshpal/drata/wiki/segmentation">Segmentation</a>
+
 
 
 

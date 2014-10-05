@@ -1,15 +1,7 @@
 Segmentation:
-Drata provides an elegant way to slice/dice and group your data. The way aggregations are done very closely resembles the way you would use aggregations on a sql query. There are 3 components of segmentation.
+Drata provides an elegant way to slice/dice and group your data. The way aggregations are done very closely resembles the way you would use aggregations on a sql query.
 
-<ol>
-<li>Selections</li>
-<li>Conditions</li>
-<li>Aggregations</li>
-</ol>
-
-Setting up sliding or static date range
 I am going to use a dataset for fictitious Shopping website checkout data.
-
 <table>
 <tr>
 	<th>ItemType</th>
@@ -40,3 +32,12 @@ I am going to use a dataset for fictitious Shopping website checkout data.
 </tr>
 </table>
 
+
+There are 3 components in building a widget.
+
+<ol>
+<li>Selections</li>
+<li>Conditions</li>
+<li>Aggregations</li>
+<li>Setting up sliding or static date range</li>
+</ol>

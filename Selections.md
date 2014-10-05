@@ -1,4 +1,4 @@
-Selections:
+###Selections:
 Selections are the properties you select to visualize in a chart.
 Every selection box has 3 components.
 <ol>

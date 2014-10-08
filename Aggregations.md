@@ -19,4 +19,6 @@ For added convenience, you can see that x-axis property type dropdown supports "
 When a property type is selected, the textbox dropdown combo filters the properties based on their type. You may specify a property that is not in the dropdown, because it is possible that drata doesn't show all the properties of your collection. This happens with schema-less/document based datasources like MongoDb, it is impossible to keep track of all the properties of all the items in a collection. However in Ms Sql server, drata will be able to find all the properties of the table being visualized.
 
 #####split by
+This is technically a "groupby", but rather than aggregating selections, this will split the results into separate components in chart, so if you are visualizing the number of checkouts per hour, you may split this by "region", which will show you the trend in number of checkouts per region.
+
 

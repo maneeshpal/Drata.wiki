@@ -6,7 +6,7 @@ Pie and Bar charts are categorized as Comparison charts. As the name implies, th
 
 Lets dig a bit deeper into how drata is wired up to process aggregations.
 
-track charts have 3 components
+###track charts have 3 components
 <ol>
 <li>the x-axis</li>
 <li>split by</li>
@@ -22,12 +22,13 @@ When a property type is selected, the textbox dropdown combo filters the propert
 This is technically a "groupby", but rather than aggregating selections, this will split the results into separate components in chart, so if you are visualizing the number of checkouts per hour, you may split this by "region", which will show you the trend in number of checkouts per region.
 
 #####Interval
-If the type of property selected for x-axis is numeric, you may specify a numeric interval to perform aggregation upon. If the type of property selected for x-axis is date, the interval format would be in hours, minutes, seconds, days, month, quarter, year.
-Formatting the date intervals:
-h => hour, m => minute, s => second, w => week, d => day
-examples:
-1h2m => 1 hour + 2 minutes
-1d2h3m => 1 day + 2 hours + 3 minutes.
-You may also select "quarter, year, month"
-These three intervals are static, you can't add numbers to them.
-Example: You can't do 2quarter, 2year, 2month.
+see intervals here
+
+### Comparison charts aggregation has 2 components
+<ol>
+<li>Group by</li>
+<li>Slice by</li>
+</ol>
+
+Both are essentially the same. I have set 2 levels of aggregation for these charts.
+You may group results by string, numeric, or date property. For date property, you have to select a date interval. For numeric property, you have to enter a numeric value for interval. See more about intervals here.

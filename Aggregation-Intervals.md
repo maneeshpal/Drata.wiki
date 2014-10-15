@@ -1,6 +1,6 @@
 When performing aggregation, an interval is expected for properties of type "numeric" and "date".
 
-For track charts, the aggregation is performed on the property you select for
+###For track charts, the aggregation is performed on the property you select for
 <ul>
 <li>Track charts: _x-axis_</li>
 <li>Comparison charts: _Group by_ and _Slice By_</li>
@@ -18,7 +18,7 @@ Formatting the date intervals:
 h => hour, m => minute, s => second, w => week, d => day
 
 
-examples:
+###Examples:
 1h2m => 1 hour + 2 minutes
 
 

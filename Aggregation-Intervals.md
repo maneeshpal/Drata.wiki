@@ -18,7 +18,7 @@ Formatting the date intervals:
 h => hour, m => minute, s => second, w => week, d => day
 
 
-####Examples:
+#####Examples:
 1h2m => 1 hour + 2 minutes
 
 
@@ -31,4 +31,4 @@ You may also select "quarter, year, month"
 These three intervals are static, you can't add numbers to them.
 
 
-Example: You can't do 2quarter, 2year, 2month.
+For example, You can't do 2quarter, 2year, 2month.

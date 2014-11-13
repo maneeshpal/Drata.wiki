@@ -7,7 +7,7 @@ A sql inspired summary is dynamically generated while you build conditions for e
 
 Ex: *(a > b)* is a simple condition 
 Ex: *(a > b or (c < d and e = f))* is a complex/compound condition resulted via grouping one or more conditions thereby nesting your conditions.
-#####Simple condition.
+#####Simple condition
 A flat condition without any nesting. There is no order of precedence in this condition. All operations are processed from left to right.
 
 <img src="http://i.imgur.com/CaZbXue.png?1"></img>

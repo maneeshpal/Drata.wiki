@@ -10,7 +10,7 @@ Ex: *(a > b or (c < d and e = f))* is a complex/compound condition resulted via 
 #####Simple condition.
 A flat condition without any nesting. There is no order of precedence in this condition. All operations are processed from left to right.
 
-<img src="http://i.imgur.com/znjRRGX.png?1"></img>
+<img src="http://i.imgur.com/CaZbXue.png?1"></img>
 
 
 For example, if your condition is *price < 455 or discount = 30 and tax < 40*, then even though *and* has more precedence over *or*, the condition is processed from left to right. So, drata will process *price < 455 or discount = 30* condition followed by *and tax < 40* to the result of the previous result.

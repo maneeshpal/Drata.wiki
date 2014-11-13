@@ -6,9 +6,9 @@ Each widget can be connected to a collection/table in a different data source, g
 
 There are 3 components involved in creating a widget.
 <ol>
-<li>Select the properties to visualize. </li>
+<li>[Select the properties to visualize](https://github.com/maneeshpal/Drata/wiki/Selections) </li>
 <li>Setup filters based on the criteria</li>
-<li>Apply aggregations if/when applicable</li>
+<li>[Apply aggregations if/when applicable](https://github.com/maneeshpal/Drata/wiki/Aggregations)</li>
 <li>Set up date range for dynamically updatable widgets</li>
 </ol>
 

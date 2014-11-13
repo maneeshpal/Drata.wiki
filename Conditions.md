@@ -15,6 +15,8 @@ For example, if your condition is *a > b or c = d and e < f*, then even though *
 
 So, if you need to have an order of precedence, create a single complex condition by expanding a condition using  <img src="http://i.imgur.com/6lnJIXD.png?1"></img> and nest your operations inside it.
 
+<img src="http://i.imgur.com/IMRKuwM.png?1"></img>
+
 
 For example, *a > b or (c = d and e < f)*
 

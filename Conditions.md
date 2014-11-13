@@ -12,11 +12,12 @@ A flat condition without any nesting. There is no order of precedence in this co
 
 <img src="http://i.imgur.com/znjRRGX.png?1"></img>
 
+
+For example, if your condition is *price < 455 or discount = 30 and tax < 40*, then even though *and* has more precedence over *or*, the condition is processed from left to right. So, drata will process *price < 455 or discount = 30* condition followed by *and tax < 40* to the result of the previous result.
+
 #####Complex/Compound condition
 <img src="http://i.imgur.com/qlK9cJv.png?1"></img>
 
-
-For example, if your condition is *price < 455 or discount = 30 and tax < 40*, then even though *and* has more precedence over *or*, the condition is processed from left to right. So, drata will process *price < 455 or discount = 30* condition followed by *and tax < 40* to the result of the previous result.
 
 So, if you need to have an order of precedence, create a single complex condition by expanding a condition using  <img src="http://i.imgur.com/6lnJIXD.png?1"></img> and nest your operations inside it.
 

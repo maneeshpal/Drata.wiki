@@ -6,7 +6,7 @@ A sql inspired summary is dynamically generated while you build conditions for e
 <img src="http://i.imgur.com/6lnJIXD.png?1"></img> Converts a simple condition to compound/complex condition allowing you to nest conditions.
 
 Ex: *(a > b)* is a simple condition 
-Ex: *(a > b or (c < d && e = f))* is a complex/compound condition resulted via grouping one or more conditions thereby nesting your conditions.
+Ex: *(a > b or (c < d and e = f))* is a complex/compound condition resulted via grouping one or more conditions thereby nesting your conditions.
 
 Drata uses a left to right approach for non-nested conditions. 
 

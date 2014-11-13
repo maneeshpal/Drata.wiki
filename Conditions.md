@@ -19,6 +19,3 @@ So, if you need to have an order of precedence, create a single complex conditio
 
 
 For example, *(price < 455 or discount = 30 and tax < 40)*
-
-
-The dropdown specifies whether the value you entered should be treated as numeric, boolean, string or date. The dropdown value gets preselected whenever you select a property against which the condition is set. You can always override the default type in the dropdown.

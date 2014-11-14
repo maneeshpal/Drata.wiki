@@ -1,6 +1,8 @@
 There are 2 date types of date range settings.
-    +Static date range
-    +Dynamic date range
+
+
+    1.Static date range
+    2.Dynamic date range
 
 the main date property that you use to filter out results. This can be the date created or any other date property that will be used as a top level filter. 
 You may specify this date as part of Conditions as well.

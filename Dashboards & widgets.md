@@ -10,7 +10,7 @@ There are 4 components involved in creating a widget.
 [Select the properties to visualize](https://github.com/maneeshpal/Drata/wiki/Selections)
 
 
-Setup filters based on the criteria
+[Setup conditions](https://github.com/maneeshpal/Drata/wiki/Conditions)
 
 
 [Apply aggregations if/when applicable](https://github.com/maneeshpal/Drata/wiki/Aggregations)

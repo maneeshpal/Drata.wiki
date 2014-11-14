@@ -4,13 +4,14 @@ Installing and configuring Drata is a piece of cake.
 #####ubuntu
 1.Node and npm
 ###### update the package manager
-    sudo apt-get update
+    $sudo apt-get update
 ###### install node distro-stable version
-    sudo apt-get install nodejs
+    $sudo apt-get install nodejs
 ###### Install node package manager
-    sudo apt-get install npm
+    $sudo apt-get install npm
 2.[MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-ubuntu/)
-3.git
+3.######git
+    $sudo apt-get install git
 
 
 

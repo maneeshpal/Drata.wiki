@@ -8,7 +8,7 @@ There are 4 components involved in creating a widget.
 
 1. [Select the properties to visualize](/maneeshpal/Drata/wiki/Selections)
 2. [Setup conditions](/maneeshpal/Drata/wiki/Conditions)
-3. [Apply aggregations if/when applicable](/maneeshpal/Drata/wiki/Aggregations)
+3. [Apply aggregations](/maneeshpal/Drata/wiki/Aggregations) if/when applicable
 4. [Date range](/maneeshpal/Drata/wiki/Date-range) for dynamically updatable widgets
 
 this explanation should go elsewhere

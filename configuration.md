@@ -2,9 +2,9 @@ Drata runs on your network. That means, you don't have to login to any external 
 Installing and configuring Drata is a piece of cake.
 
 #####ubuntu
-###### 1.update the package manager
+###### 1.Update the package manager
     $sudo apt-get update
-###### 2.install node distro-stable version
+###### 2.Install node distro-stable version
     $sudo apt-get install nodejs
 ###### 3.Install node package manager
     $sudo apt-get install npm

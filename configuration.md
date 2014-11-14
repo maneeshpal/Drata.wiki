@@ -12,8 +12,17 @@ Installing and configuring Drata is a piece of cake.
 ###### 5.Install Git
     $sudo apt-get install git
 
+#####Mac
+###### 1.Install node 
+You may install node directly from http://nodejs.org/download/. 
+
+This should install npm as well (node package manager)
+###### 2.Install [MongoDB](http://docs.mongodb.org/manual/tutorial/install-mongodb-on-os-x/)
 
 
+I suggest you install MongoDb using [homebrew](http://brew.sh/). It is mentioned on mongo website. Trust me, it will save you some extra work.
+###### 3.Install Git
+    $sudo apt-get install git
 then start your server using
 
 node app.js

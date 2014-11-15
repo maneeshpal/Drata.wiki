@@ -9,6 +9,8 @@ Pie and Bar charts are categorized as Comparison charts. As the name implies, th
 Lets dig a bit deeper into how drata is wired up to process aggregations.
 
 #####track charts have 3 components
+![](http://i.imgur.com/8UPsVtv.png?2)
+
 <ol>
 <li>the x-axis</li>
 <li>split by</li>

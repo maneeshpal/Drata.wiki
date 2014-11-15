@@ -1,3 +1,8 @@
+<style>
+.install-section {
+background-color:#ccc;
+}
+</style>
 Drata runs on your network. That means, you don't have to login to any external application to access it. Drata runs on node. So you may install it on windows as well as linux based servers.
 Installing and configuring Drata is a piece of cake.
 

@@ -36,7 +36,7 @@ Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 <li>Groupby level2</li>
 </ol>
 
-drata supports 2 levels of aggregation for these charts.
+Drata supports 2 levels of aggregation for these charts.
 You may group results by string, numeric, or date property.
 
 ![](http://i.imgur.com/sqponN6.png?1)

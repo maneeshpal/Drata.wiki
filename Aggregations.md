@@ -8,7 +8,7 @@ Pie and Bar charts are categorized as Comparison charts. As the name implies, th
 
 Lets dig a bit deeper into how drata is wired up to process aggregations.
 
-#####track charts have 3 components
+####track charts have 3 components
 ![](http://i.imgur.com/8UPsVtv.png?2)
 
 <ol>
@@ -28,7 +28,7 @@ This is technically a "groupby", but rather than aggregating selections, this wi
 ##### Interval
 Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 
-##### Comparison charts aggregation has 2 components
+####Comparison charts aggregation has 2 components
 ![](http://i.imgur.com/2WlW9hd.png?1)
 
 <ol>

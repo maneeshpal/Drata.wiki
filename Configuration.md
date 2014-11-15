@@ -75,3 +75,9 @@ Now, configure the database server information in /routes/config.json.
 			"databaseName": "drataStore"
 		}
 	}
+
+
+"dataSources" is an array, so you may configure as many database servers as you want. 
+
+"drataInternal" is the database that Drata uses internally to store your local instance information. So it is seperated out from other data sources.
+

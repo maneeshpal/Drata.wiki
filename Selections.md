@@ -16,7 +16,7 @@ A sql inspired select statement is dynamically built while you interact with sel
 You may have as many nested levels of complex selections as you wish. Ex: a + (b + (c * d)) + e. Every complex selection should have “Alias name” specified.
 
 
-![](http://i.imgur.com/UBWmPb8.png?1)
+![](http://i.imgur.com/UBWmPb8.png?2)
 
 
 #####Percentage change

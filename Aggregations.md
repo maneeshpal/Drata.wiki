@@ -25,14 +25,20 @@ When a property type is selected, the textbox dropdown combo filters the propert
 #####split by
 This is technically a "groupby", but rather than aggregating selections, this will split the results into separate components in chart, so if you are visualizing the number of checkouts per hour, you may split this by "region", which will show you the trend in number of checkouts per region.
 
-#####Interval
-see intervals here
+##### Interval
+Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 
 ##### Comparison charts aggregation has 2 components
+![](http://i.imgur.com/2WlW9hd.png?1)
+
 <ol>
 <li>Groupby</li>
 <li>Groupby level2</li>
 </ol>
 
 drata supports 2 levels of aggregation for these charts.
-You may group results by string, numeric, or date property. For date property, you have to select a date interval. For numeric property, you have to enter a numeric value for interval. See more about intervals here.
+You may group results by string, numeric, or date property.
+
+![](http://i.imgur.com/sqponN6.png?1)
+
+As shown in the above figure, for date property, you have to select a date interval. For numeric property, you have to enter a numeric value for interval. See more about [intervals](/maneeshpal/Drata/wiki/interval).

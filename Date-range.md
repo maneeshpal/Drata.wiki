@@ -1,20 +1,25 @@
-Date range serves as top level date filter, and can be considered as a top level condition. For a proper setup, Drata expects your table/collection to have a date property/column. This can be the date created or any other date property.
+You can setup a date range for your chart, which will be used by Drata to filter out data that is not within the bounds of the range.
+Only properties of type 'date' can be used for specifying date range.
 
 There are 2 date types of date range settings.
     1. Static date range
     2. Dynamic date range
 
+
+You may set static or dynamic date for 'from' date and 'to' date.
+
+
 #####Static date range
-![](http://i.imgur.com/G9yxoih.png?1)
+[[images/static_date_range.png]]
 
 
 Static range is just the min and max date filter. It does not change over time since you will select a hardcoded date.
 
 #####Dynamic date range
-![](http://i.imgur.com/wyYKy15.png?1)
+[[images/dynamic_date_range.png]]
 
 
-This is considered to be a sliding date range tha causes the results to change over time. When selected, you will see a slider and a dropdown. The dropdown signifies whether the interval being set is of type *minute, hours, months or years*, while you can use the slider to set a range.
+With dynamic date selected, the date range will be calculated everytime the chart is loaded. This is useful for widgets that needs to display data over a certain period of sliding window.
 
 
 An expression is dynamically generated based on the date interval you selected.

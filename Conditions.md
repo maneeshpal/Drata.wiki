@@ -3,7 +3,7 @@ Drata allows you to apply complex conditions to filter out unwanted data from vi
 #####Expression
 A sql inspired summary is dynamically generated while you build conditions for extra visibility.
 
-<img src="http://i.imgur.com/6lnJIXD.png?1"></img> Converts a simple condition to compound/complex condition allowing you to nest conditions.
+[[images/plus.png]] Converts a simple condition to compound/complex condition allowing you to nest conditions.
 
 Ex: *(a > b)* is a simple condition 
 Ex: *(a > b or (c < d and e = f))* is a complex/compound condition resulted via grouping one or more conditions thereby nesting your conditions.

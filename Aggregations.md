@@ -9,7 +9,7 @@ Pie and Bar charts are categorized as Comparison charts. As the name implies, th
 Lets dig a bit deeper into how drata is wired up to process aggregations.
 
 ####track charts have 3 components
-![](http://i.imgur.com/8UPsVtv.png?2)
+[[images/track_chart_components.png]]
 
 <ol>
 <li>the x-axis</li>
@@ -29,7 +29,7 @@ This is technically a "groupby", but rather than aggregating selections, this wi
 Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 
 ####Comparison charts aggregation has 2 components
-![](http://i.imgur.com/2WlW9hd.png?1)
+[[images/comparison_chart_aggregation_1.png]]
 
 <ol>
 <li>Groupby</li>
@@ -39,6 +39,6 @@ Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 Drata supports 2 levels of aggregation for these charts.
 You may group results by string, numeric, or date property.
 
-![](http://i.imgur.com/sqponN6.png?1)
+[[images/comparison_chart_aggregation_2.png]]
 
 As shown in the above figure, for date property, you have to select a date interval. For numeric property, you have to enter a numeric value for interval. See more about [intervals](/maneeshpal/Drata/wiki/interval).

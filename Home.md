@@ -1,10 +1,10 @@
-### Drata is a simple data visualization tool built with primary focus on data segmentation.
+### Drata is a simple data visualization tool built with a primary focus on data segmentation.
 
-Drata is a self hosted application that can be deployed in your local network. It connects to your existing database(s) and provides you the tools for analyzing your data. Drata is schema agnostic, and relies on the user to determine the validity of data queries.
-Drata currently supports Mongodb and MS Sql Server. More integrations are being actively developed.
-Drata is a single page app, that runs on Node, and the visualizations are powered by D3 js. It currently supports a light theme and dark theme.
+Drata is a self-hosted application that can be deployed in your local network. It connects to your existing database(s) and provides you with tools for analyzing your data. Drata is schema agnostic, and relies on the user to determine the validity of data queries.
+Drata currently supports MongoDB and MS SQL Server. More integrations are being actively developed.
+Drata is a single page app running on Node with visualizations powered by D3.js. It currently supports a light theme and dark theme.
 
-I made some efforts to document some user interactions here in wiki. You may turn on help on widget editor which will help you understand data segmentation and other complex interactions.
+I made some efforts to document some user interactions here in the wiki. You may turn Help on in the widget editor which will help you understand data segmentation and other complex interactions.
 
 Checkout the [demo] (http://drata.org/demo)
 

@@ -83,4 +83,4 @@ Now, configure the database server information in /routes/config.json.
 
 "type" is the enum that identifies whether the database server is MongoDB or MS Sql Server. Currently Drata supports only those 2 types of database servers.
 
-###‘Alias’ property should be unique to properly identify the datasource. 
+#######‘Alias’ property should be unique to properly identify the datasource. 

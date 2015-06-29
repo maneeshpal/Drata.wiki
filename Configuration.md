@@ -81,4 +81,6 @@ Now, configure the database server information in /routes/config.json.
 
 "drataInternal" is the database that Drata uses internally to store your local instance information. So it is seperated out from other data sources.
 
-"type" is the enum that identifies whether the database server is MongoDB or MS Sql Server. Currently Drata supports only those 2 types of database servers. 
+"type" is the enum that identifies whether the database server is MongoDB or MS Sql Server. Currently Drata supports only those 2 types of database servers.
+
+###‘Alias’ property should be unique to properly identify the datasource. 

@@ -10,6 +10,3 @@ There are 4 components involved in creating a widget.
 2. [Setup conditions](/maneeshpal/Drata/wiki/Conditions)
 3. [Apply aggregations](/maneeshpal/Drata/wiki/Aggregations) if/when applicable
 4. [Date range](/maneeshpal/Drata/wiki/Date-range) for dynamically updatable widgets
-
-this explanation should go elsewhere
-The datasources should be set in config.json under /routes. You may have as many instances of Mongodb or Ms Sql server as you want. ‘Alias’ property should be unique to properly identify the datasource.

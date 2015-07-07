@@ -3,14 +3,14 @@ Line Chart and Area Chart are functionally the same, but differ in look and feel
 
 This documentation shows line chart but everything explained here applies to Area Chart as well.
 
-
-###### Below is Widget Editor view showing preview on the right and query builder to the left. All the bullet pointers are explained below the figure.
+####Widget Editor
+###### This view show chart preview on the right and query builder to the left.
 
 [[images/widgets/linechart_widgetbuilder.png]]
 ###### Figure 1
 
 
-1. <h6>Selections</h6>You may select as many properties as you wish to be visualized. If you did not specify "split by" as shown in #4, every selection, will result in a new line, one each for each selection on a single line chart. If you specify "split by" as shown in #4, each selection you make will result in a new line chart resulting in multiple line charts that can toggled as shown in #7. [See more about selections](/maneeshpal/Drata/wiki/configuration)
+1. <strong>Selections: </strong>You may select as many properties as you wish to be visualized. If you did not specify "split by" as shown in #4, every selection, will result in a new line, one each for each selection on a single line chart. If you specify "split by" as shown in #4, each selection you make will result in a new line chart resulting in multiple line charts that can toggled as shown in #7. [See more about selections](/maneeshpal/Drata/wiki/configuration)
 
 2. <strong>% change: </strong>Selecting this option will visualize percent change in the value of selection over specified interval in your x-axis. <h6>Distinct</h6> By selecting this option, duplicate values of the property you selected will be eliminated. This is usefull when working with de-normalized data structures.
 3. <strong>x-axis: </strong>You may select any <em>numeric, date</em> properties to represent your x-axis. Specifying an interval will group the results within the interval specified. [See more about intervals](/maneeshpal/Drata/wiki/)
@@ -53,7 +53,7 @@ This documentation shows line chart but everything explained here applies to Are
 	</tr>
 </table>
 
-##### Widget View options
+#### Widget View options
 [[images/widgets/linechart_widget.png]]
 ######Figure 2
 <h6>The changes you make to any of the widget view options explained below will persist those changes immediately. So, you dont need to edit the widget inorder to save these changes.</h6>
@@ -63,5 +63,10 @@ This documentation shows line chart but everything explained here applies to Are
 4. <strong>Auto Refresh: </strong> You may set the chart to refresh its contents at an interval. A textbox will appear if you click on the "refresh" icon on the right which lets you specify time in seconds.
 5. <strong>Labels: </strong>You can toggle these labels to show/hide individual lines of widget.
 
+
+####Tabular data view
 [[images/widgets/linechart_Tabular_dataview.png]]
-[[images/widgets/linechart_tabular.png]]
+######Figure 3
+1. Depending on how you built your query using widget editor, the resulting data could resolve to multiple groups. This label is an index to those groups.
+2. In the context of line chart, this column resolves to x-axis in the chart.
+3. This is value being visualized on y-axis.

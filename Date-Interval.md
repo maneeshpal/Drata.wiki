@@ -1,9 +1,7 @@
 When performing aggregation, an interval is expected for properties of type _numeric_ and _date_.
 
-#####For track charts, the aggregation is performed on the property you select for
-
-1. Track charts <em>(line, area, trend)</em>: _x-axis_
-2. Comparison charts <em>(bar, pie)</em>: _Group by_ and _Slice By_
+#####For line, area and trend charts, the aggregation is performed if you specify an interval for x-axis.
+#####For bar and pie, aggregation is performed when you set "groupby" and "groupby level 2" options in widget builder.
 
 If the type of property is of type _numeric_, you should specify a numeric interval to perform aggregation upon. 
 

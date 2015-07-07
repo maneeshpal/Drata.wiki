@@ -1,3 +1,4 @@
+[[images/widgets/logo_main.png]]
 ### Drata is a simple data visualization tool built with a primary focus on data segmentation.
 
 Drata is a self-hosted application that can be deployed in your local network. It connects to your existing database(s) and provides you with tools for analyzing your data. Drata is schema agnostic, and relies on the user to determine the validity of data queries.

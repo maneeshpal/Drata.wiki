@@ -10,7 +10,7 @@ This documentation shows line chart but everything explained here applies to Are
 ###### Figure 1
 
 
-1. <strong>Selections: </strong>You may select as many properties as you wish to be visualized. If you did not specify "split by" as shown in #4, every selection, will result in a new line, one each for each selection on a single line chart. If you specify "split by" as shown in #4, each selection you make will result in a new line chart resulting in multiple line charts that can toggled as shown in #7. [See more about selections](/maneeshpal/Drata/wiki/configuration)
+1. <strong>Selections: </strong>You may select as many properties as you wish to be visualized. If you did not specify "split by" as shown in #4, every selection, will result in a new line, one each for each selection on a single line chart. If you specify "split by" as shown in #4, each selection you make will result in a new line chart resulting in multiple line charts that can toggled as shown in #7. [See more about selections](/maneeshpal/Drata/wiki/Selections)
 
 2. <strong>% change: </strong>Selecting this option will visualize percent change in the value of selection over specified interval in your x-axis. <h6>Distinct</h6> By selecting this option, duplicate values of the property you selected will be eliminated. This is usefull when working with de-normalized data structures.
 3. <strong>x-axis: </strong>You may select any <em>numeric, date</em> properties to represent your x-axis. Specifying an interval will group the results within the interval specified. [See more about intervals](/maneeshpal/Drata/wiki/)

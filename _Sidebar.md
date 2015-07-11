@@ -1,4 +1,4 @@
 **Intro**
-* [[Why Drata ?]]
-* [[Dashboards widgets]]
+* [[Why Drata?]]
+* [[Dashboards & widgets]]
 * [[configuration]]

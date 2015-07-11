@@ -14,3 +14,4 @@
 * [[Date Interval]]
 * [[Conditions]]
 * [[Aggregations]]
+* [[Format for specifying Date Interval]]

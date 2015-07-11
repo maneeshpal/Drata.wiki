@@ -1,0 +1,1 @@
+[[images/widgets/barchart_widgetbuilder.png]]

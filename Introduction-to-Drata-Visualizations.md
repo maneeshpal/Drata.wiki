@@ -1,6 +1,7 @@
 #### About drata visualizations
 
 Most of he conventional visualization tools are built along the lines of visualizing something by default based on the data you are tracking, and then lets users apply rules and switch visualizations. There is nothing wrong with that approach, but it leaves less room for building visualization with intelligent data segmentation and aggregations.
+
 Drata takes a different approach though. You may notice that Drata needs you to specify the kind of visualization upfront, rather than giving you the ability to switch post widget creation.
 
 This is because, Drata expects different format for linechart, areachart and Trend chart as opposed to Pie and bar charts. This hard set fundamental distinction lets Drata segment the data more efficiently geared towards providing useful visualizations, and not dumb and beautiful charts.

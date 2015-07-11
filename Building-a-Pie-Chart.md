@@ -1,0 +1,1 @@
+[[images/widgets/piechart_widgetbuilder.png]]

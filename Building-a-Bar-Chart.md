@@ -21,52 +21,60 @@ This view you see below is the Widget Editor view. All the important functionali
 
 <table>
 	<tr>
-		<th>Selections</th>
-		<th>GroupBy</th>
-		<th>GroupBy level 2</th>
-		<th>summary</th>
+		<th>Query</th>
 		<th>Resulting Visualization</th>
 	</tr>
 	<tr>
-		<td>1 property</td>
-		<td>No</td>
-		<td>No</td>
-		<td>Pretty much useless, unless you want to see the <em>count, avg, sum</em> of the selection</td>
+		<td>
+			<h6>1 selection, with <em>no GroupBy</em> and <em>no GroupBy level 2</em></h6>
+			Pretty much basic, you can visualize the <em>count, avg, sum</em> of the selection
+		</td>
 		<td><h6>1 Bar Chart with 1 bar</h6> [[images/widgets/bar/bar_1s_0g_0g2.png]]</td>
 	</tr>
 	<tr>
-		<td>1 property</td>
-		<td>yes</td>
-		<td>No</td>
-		<td></td>
+		<td>
+			<h6>1 selection, grouped by Geography. No GroupBy level 2 specified</h6>
+			_sum_ aggregate function is applied on Price for each geography.
+		</td>
 		<td>[[images/widgets/bar/bar_1s_1g_0g2.png]]</td>
 	</tr>
 	<tr>
-		<td>1 property</td>
-		<td>yes</td>
-		<td>yes</td>
-		<td></td>
+		<td>
+			<h6>1 selection, grouped by _Geography_ and _Sex_</h6>
+			_sum_ aggregate function is applied on _Price_ for each geography. Each of these groups is further grouped by _sex_.
+
+			So, you will see each bar group split between _male_ and _female_.
+		</td>
 		<td>[[images/widgets/bar/bar_1s_1g_1g2.png]]</td>
 	</tr>
 	<tr>
-		<td>2 or more properties</td>
-		<td>No</td>
-		<td>No</td>
-		<td></td>
+		<td>
+			<h6>2 properties are selected for visualization without any _GroupBy_</h6>
+			Since this is Bar chart, inorder to compare the two properties selected, Drata requires you to apply aggregate functions over those selections.
+			Just for brevity, you can see that in this visualization, we select average(price), and sum(discount).
+			If this was a line chart, we could have visualized value of those properties over a date property or something else that can represent x-axis. 
+			You will see this approach for Pie chart as well.
+		</td>
 		<td>[[images/widgets/bar/bar_2s_0g_0g2.png]]</td>
 	</tr>
 	<tr>
-		<td>2 or more properties</td>
-		<td>yes</td>
-		<td>No</td>
-		<td></td>
+		<td>
+			<h6>2 selections are selected for visualization grouped by _Geography_</h6>
+			In this scenario, all the selections you make will be visualized in a single bar chart with as many groups of bars, as there are selections.
+
+			In the illustration, you can see _count of price_ and _count of discount_ are both visualized, with each group further split between geographies.
+		</td>
 		<td>[[images/widgets/bar/bar_2s_1g_0g2.png]]</td>
 	</tr>
 	<tr>
-		<td>2 or more properties</td>
-		<td>yes</td>
-		<td>yes</td>
-		<td></td>
+		<td>
+			<h6>2 selections grouped by _Geography_ and _Sex_ </h6>
+			In this illustration, we have multiple selections split twice between two _GroupBy_ properties. This results in 2 bar charts. 
+
+			If you specify _GroupBy_ and _GroupBy level2_ , each selection will result in its own barchart. 
+
+			These charts can be toggled using a dropdown as shown in the ilustration.
+		</td>
 		<td>[[images/widgets/bar/bar_2s_1g_1g2.png]]</td>
 	</tr>
 </table>

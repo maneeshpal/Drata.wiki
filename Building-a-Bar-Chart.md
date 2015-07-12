@@ -25,14 +25,14 @@ This view you see below is the Widget Editor view. All the important functionali
 		<th>GroupBy</th>
 		<th>GroupBy level 2</th>
 		<th>summary</th>
-		<th>Visualization</th>
+		<th>Resulting Visualization</th>
 	</tr>
 	<tr>
 		<td>1 property</td>
 		<td>No</td>
 		<td>No</td>
-		<td>1 Bar Chart with 1 bar. Pretty much useless, unless you want to see the <em>count, avg, sum</em> of the selection</td>
-		<td>[[images/widgets/bar/bar_1s_0g_0g2.png]]</td>
+		<td>Pretty much useless, unless you want to see the <em>count, avg, sum</em> of the selection</td>
+		<td><h6>1 Bar Chart with 1 bar</h6> [[images/widgets/bar/bar_1s_0g_0g2.png]]</td>
 	</tr>
 	<tr>
 		<td>1 property</td>

@@ -1,6 +1,6 @@
 **Intro**
-* [[Dashboards & widgets]]
 * [[configuration]]
+* [[Dashboards & widgets]]
 
 **Building Visualizations**
 * [About visualizations](Introduction to Drata Visualizations)

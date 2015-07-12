@@ -25,11 +25,11 @@ This view you see below is the Widget Editor view. All the important functionali
 		<th>Resulting Visualization</th>
 	</tr>
 	<tr>
-		<td>
+		<td style="width:35%">
 			<h6>1 selection, with <em>no GroupBy</em> and <em>no GroupBy level 2</em></h6>
 			Pretty much basic, you can visualize the <em>count, avg, sum</em> of the selection
 		</td>
-		<td><h6>1 Bar Chart with 1 bar</h6> [[images/widgets/bar/bar_1s_0g_0g2.png]]</td>
+		<td style="width:65%"><h6>1 Bar Chart with 1 bar</h6> [[images/widgets/bar/bar_1s_0g_0g2.png]]</td>
 	</tr>
 	<tr>
 		<td>

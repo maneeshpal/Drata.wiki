@@ -17,6 +17,15 @@ Checkout the [demo] (http://drata.org/demo)
 
 
 
+that doesn't leave any footprint out of it's realm. 
+
+leaving footprint
+integrates with your datastores
+self hosted and works on Linux and Windows environment
+Focused on Data segmentation, nothing more.
+Extensible Visualizations based on D3.js.
+Open source
+
 
 
 

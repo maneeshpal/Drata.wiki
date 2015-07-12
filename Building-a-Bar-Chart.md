@@ -21,8 +21,8 @@ This view you see below is the Widget Editor view. All the important functionali
 
 <table>
 	<tr>
-		<th>Query</th>
-		<th>Resulting Visualization</th>
+		<th width="35%">Query</th>
+		<th width="65%">Resulting Visualization</th>
 	</tr>
 	<tr>
 		<td style="width:35%">

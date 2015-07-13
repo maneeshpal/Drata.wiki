@@ -87,9 +87,12 @@ Now, create a new file  "config.json" in routes/ and copy the JSON structure fro
 
 ######‘Alias’ property should be unique to properly identify the datasource. 
 
-Fire it up using 
+###### Make sure Mongo instance is running.
 
-	$mongod
+  $mongod
+
+##### Fire it up using 
+
 	$node app.js
 
 You may configure mongo and node as a service so it runs as a background job.

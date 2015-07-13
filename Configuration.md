@@ -41,10 +41,7 @@ or you may install it directly from http://git-scm.com/download/win
 
 ##### Now it's time to setup your Instance of Drata.
 
-First, clone the Master branch, since it is the stable version.
-
-
-If you want to take a peek at ongoing development, and some untested features, go ahead and clone the dev branch.
+First, clone the Master branch.
 
 then, install all the project dependancies for Drata
 
@@ -56,7 +53,8 @@ Now, configure the database server information in /routes/config.json.
     
 
 	{
-		"demo" : true,
+		"broadcastDashboardUpdates" : true,
+	        "logRequests": true,
 		"dataSources" : [{
 			"alias" : "alias_name_for_server",
 			"serverName": "actual_server_name",
@@ -79,8 +77,11 @@ Now, configure the database server information in /routes/config.json.
 
 "dataSources" is an array, so you may configure as many database servers as you want. 
 
-"drataInternal" is the database that Drata uses internally to store your local instance information. So it is seperated out from other data sources.
+"drataInternal" is the database that Drata uses internally to store your dashboard information. So it is separated out from other data sources.
 
 "type" is the enum that identifies whether the database server is MongoDB or MS Sql Server. Currently Drata supports only those 2 types of database servers.
 
+"broadcastDashboardUpdates": Drata uses sockets to broadcasts any updates that were made on a dashboard to other browser clients accessing the same dashboard in order to maintain sync. If that gets annoying, you can always turn it off. I highly recommend keeping it turned ON, so others don't overwrite the changes you make on a widget.
+
+"logRequests": Super simple page hit log to track every page load. Just in case if you need to draw analytics on Drata itself.
 ######‘Alias’ property should be unique to properly identify the datasource. 

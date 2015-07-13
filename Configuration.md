@@ -54,7 +54,7 @@ Now, configure the database server information in /routes/config.json.
 
 	{
 		"broadcastDashboardUpdates" : true,
-	        "logRequests": true,
+                "logRequests": true,
 		"dataSources" : [{
 			"alias" : "alias_name_for_server",
 			"serverName": "actual_server_name",

@@ -89,7 +89,7 @@ Now, create a new file  "config.json" in routes/ and copy the JSON structure fro
 
 ###### Make sure Mongo instance is running.
 
-  $mongod
+    $mongod
 
 ##### Fire it up using 
 

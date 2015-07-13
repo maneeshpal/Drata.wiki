@@ -11,7 +11,7 @@
 **Widget Builder functionality**
 * [[Selections]]
 * [[Date range]]
-* [[Date Interval]]
+* [[Interval]]
 * [[Conditions]]
 * [[Aggregations]]
 * [[Format for specifying Date Interval]]

@@ -11,6 +11,7 @@ For example, in line chart, when you group data by a property, Drata will visual
 
 Don't get me wrong, but Linechart and Area charts does have the ability to aggregate data. Its done using the property you select as your x-axis. When you group a date property on x-axis by a specific interval, it will result in timeseries chart. 
 
+###### Note: The explanation below applies to Area, Bar and Pie Charts as well.
 
 #### Example Linechart widget
 [[images/widgets/linechart_widget.png]]
@@ -29,3 +30,8 @@ Don't get me wrong, but Linechart and Area charts does have the ability to aggre
 1. Depending on how you built your query using widget editor, the resulting data could resolve to multiple groups. This label is an index to those groups.
 2. In the above figure, we are dealing with line chart. So this column resolves to x-axis in the chart.
 3. This is value being visualized on y-axis.
+
+Checkout how to 
+* [[Build a Line Chart and Area Chart]]
+* [[Build a Bar Chart]]
+* [[Build a Pie Chart]]

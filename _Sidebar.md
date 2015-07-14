@@ -4,9 +4,9 @@
 
 **Building Visualizations**
 * [About visualizations](Introduction to Drata Visualizations)
-* [[Building a Line Chart and Area Chart]]
-* [[Building a Bar Chart]]
-* [[Building a Pie Chart]]
+* [[Build a Line Chart and Area Chart]]
+* [[Build a Bar Chart]]
+* [[Build a Pie Chart]]
 
 **Widget Builder functionality**
 * [[Selections]]

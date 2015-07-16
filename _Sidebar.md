@@ -1,5 +1,6 @@
 [Live Demo](http://drata.io/demo)
 
+Maneeshpal Bandlamudi <admin@drata.io>
 
 **Intro**
 * [[home]]

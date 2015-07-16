@@ -1,1 +1,1 @@
-[Live Demo](http://drata.io/demo) | Contact : admin@drata.io | [MIT License](http://opensource.org/licenses/MIT)
+[Live Demo](http://drata.io/demo) | Contact : Maneeshpal Bandlamudi <admin@drata.io> | [MIT License](http://opensource.org/licenses/MIT)

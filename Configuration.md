@@ -59,7 +59,9 @@ Now, create a new file  "config.json" in routes/ and copy the JSON structure fro
 			"alias" : "alias_name_for_server",
 			"serverName": "actual_server_name",
 			"port" : PORT_NUMBER,
-			"type": "mongodb"
+			"type": "mongodb",
+                        "username": "username",  <-- Optional
+			"password": "pwd"  <-- Optional
 		},{
 			"alias" : "alias_name_sql_server",
 			"serverName": "actual_server_name",
@@ -84,6 +86,8 @@ Now, create a new file  "config.json" in routes/ and copy the JSON structure fro
 "broadcastDashboardUpdates": Drata uses sockets to broadcasts any updates that were made on a dashboard to other browser clients accessing the same dashboard in order to maintain sync. If that gets annoying, you can always turn it off. I highly recommend keeping it turned ON, so others don't overwrite the changes you make on a widget.
 
 "logRequests": Super simple page hit log to track every page load. Just in case if you need to draw analytics on Drata itself.
+
+No need to specify <i>username</i> and <i>password</i> for Mongo Instance if your database doesn't have authentication setup.
 
 ######‘Alias’ property should be unique to properly identify the datasource. 
 

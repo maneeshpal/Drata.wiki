@@ -1,5 +1,5 @@
 Selections are the properties you select to visualize in a chart.
-#####Every selection box has 5 components.
+##### Every selection box has 5 components.
 
 
 <div>
@@ -16,11 +16,11 @@ Selections are the properties you select to visualize in a chart.
 
 A sql inspired select statement is dynamically built while you interact with selection boxes.
 
-#####Simple selection
+##### Simple selection
 [[images/simple_selection.png]]
 
 A selection made using 1 property.
-#####Compound/Complex selections
+##### Compound/Complex selections
 [[images/complex_selection.png]]
 
 

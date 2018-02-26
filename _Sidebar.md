@@ -5,7 +5,7 @@ Maneeshpal Bandlamudi <admin@drata.io>
 **Intro**
 * [[home]]
 * [[configuration]]
-* [[Dashboards & widgets]]
+* [[Dashboards-&-widgets]]
 
 **Building Visualizations**
 * [About visualizations](Introduction to Drata Visualizations)

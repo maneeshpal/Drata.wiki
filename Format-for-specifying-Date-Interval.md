@@ -5,7 +5,7 @@ This format is used when specifying date interval when Grouping data on charts, 
 h => hour, m => minute, s => second, w => week, d => day
 
 
-#####Examples:
+##### Examples:
 <table>
 <tr><th>format</th><th>resolution</th><th>Description</th></tr>
 <tr>

@@ -1,7 +1,7 @@
 Drata runs on your network. That means, you don't have to login to any external application to access it. Drata runs on node. So you may install it on windows as well as linux based servers.
 Installing and configuring Drata is a piece of cake.
 
-#####ubuntu
+##### ubuntu
 ###### 1.Update the package manager
     $sudo apt-get update
 ###### 2.Install node distro-stable version
@@ -12,7 +12,7 @@ Installing and configuring Drata is a piece of cake.
 ###### 5.Install Git
     $sudo apt-get install git
 
-#####Mac
+##### Mac
 ###### 1.Install node 
 You may install node directly from http://nodejs.org/download/. 
 

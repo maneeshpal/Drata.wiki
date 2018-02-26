@@ -3,7 +3,7 @@ Line Chart and Area Chart are functionally the same, but differ in look and feel
 
 This documentation shows line chart but everything explained here applies to Area Chart as well.
 
-####Widget Editor
+#### Widget Editor
 ###### This view show chart preview on the right and query builder to the left.
 
 [[images/widgets/linechart_widgetbuilder.png]]

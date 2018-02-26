@@ -9,13 +9,13 @@ There are 2 date types of date range settings.
 You may set static or dynamic date for 'from' date and 'to' date.
 
 
-#####Static date range
+##### Static date range
 [[images/static_date_range.png]]
 
 
 Static range is just the min and max date filter. It does not change over time since you will select a hardcoded date.
 
-#####Dynamic date range
+##### Dynamic date range
 [[images/dynamic_date_range.png]]
 
 

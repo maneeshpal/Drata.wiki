@@ -8,7 +8,7 @@ Pie and Bar charts are categorized as Comparison charts. As the name implies, th
 
 Lets dig a bit deeper into how drata is wired up to process aggregations.
 
-####track charts have 3 components
+#### track charts have 3 components
 [[images/track_chart_components.png]]
 
 <ol>
@@ -22,13 +22,13 @@ The x-axis can be any numeric or date property. You cannot have string/varchar p
 For added convenience, you can see that x-axis property type dropdown supports "currency", which just means that the chart will show x-axis formatted as currency, for all other purposes it is treated as number.
 When a property type is selected, the textbox dropdown combo filters the properties based on their type. You may specify a property that is not in the dropdown, because it is possible that drata doesn't show all the properties of your collection. This happens with schema-less/document based datasources like MongoDb, it is impossible to keep track of all the properties of all the items in a collection. However in Ms Sql server, drata will be able to find all the properties of the table being visualized.
 
-#####split by
+##### split by
 This is technically a "groupby", but rather than aggregating selections, this will split the results into separate components in chart, so if you are visualizing the number of checkouts per hour, you may split this by "region", which will show you the trend in number of checkouts per region.
 
 ##### Interval
 Checkout [intervals](/maneeshpal/Drata/wiki/interval) section for explanation.
 
-####Comparison charts aggregation has 2 components
+#### Comparison charts aggregation has 2 components
 [[images/comparison_chart_aggregation_1.png]]
 
 <ol>
